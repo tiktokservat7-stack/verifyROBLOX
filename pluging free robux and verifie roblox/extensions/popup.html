@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 260px;
+      padding: 16px;
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a1a2e;
+      color: #fff;
+    }
+    h2 {
+      font-size: 15px;
+      text-align: center;
+      margin-bottom: 14px;
+      color: #00d4ff;
+    }
+    .status {
+      text-align: center;
+      font-size: 13px;
+      margin-bottom: 14px;
+      padding: 6px 10px;
+      border-radius: 8px;
+    }
+    .status.on { background: #162b1e; color: #4ade80; }
+    .status.off { background: #2b1616; color: #f87171; }
+    .btns { display: flex; gap: 10px; }
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:active { transform: scale(0.96); }
+    #activate { background: #22c55e; color: #fff; }
+    #activate:hover { background: #16a34a; }
+    #deactivate { background: #ef4444; color: #fff; }
+    #deactivate:hover { background: #dc2626; }
+  </style>
+</head>
+<body>
+  <h2>Roblox 1M Robux</h2>
+  <div id="status" class="status on">Active</div>
+  <div class="btns">
+    <button id="activate">Activer</button>
+    <button id="deactivate">Desactiver</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Roblox 1M Robux & Verified",
+  "version": "1.0",
+  "description": "Affiche 1M Robux et badge vérifié sur Roblox",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.roblox.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
